@@ -57,6 +57,13 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .proj:first-of-type{margin-top:36px}
 .proj p{margin-top:10px}.proj .links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px;font-weight:600}
 .links a{display:inline-flex;align-items:center;min-height:44px}
+.shot{margin:0;max-width:540px;width:100%;grid-column:2}
+.shot video,.shot img{display:block;width:100%;height:auto;border:3px solid var(--ink);border-radius:12px;background:#0e1116}
+.shot figcaption{margin-top:8px;font-size:15px;line-height:1.45;color:var(--soft)}
+.shot a{display:block;position:relative;color:inherit;text-decoration:none}
+.film{position:relative}
+.shot .play{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border:0;border-radius:999px;background:#0b0b0c;color:#fff;box-shadow:0 0 0 2px #fff;font:600 16px/1 Figtree,system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+.shot .play::before{content:"";border:8px solid transparent;border-left:13px solid #fff;border-right:0}
 .line{display:flex;align-self:center;--c:var(--blue)}
 .line li{flex:1;position:relative;padding:36px 10px 0 0;font-size:15.5px;line-height:1.35}
 .line li::before{content:"";position:absolute;top:8px;left:0;right:0;height:10px;background:var(--c)}
@@ -98,6 +105,7 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 @media(max-width:760px){
 .intro,.proj,.offer,.two{grid-template-columns:minmax(0,1fr)}
 .map .wide{display:none}.map .tall{display:block;max-width:440px}
+.shot{grid-column:auto;max-width:none}
 .line{flex-direction:column}
 .line li{padding:0 0 22px 40px;min-height:44px}
 .line li::before{top:0;bottom:0;left:5px;right:auto;width:10px;height:auto}
@@ -166,18 +174,22 @@ nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 <article class="proj">
 <div><h3>Handover Buddy</h3><p>A Rovo agent for Jira and Confluence. It writes a handover brief from your open work and saves it only after you agree. My Atlassian Codegeist 2026 entry.</p><div class="links"><a href="https://devpost.com/software/handover-buddy">See it on Devpost</a></div></div>
 <ol class="line" style="--c:var(--red)"><li>Reads your open Jira work</li><li>Finds related Confluence pages</li><li>Writes the brief</li><li class="ask">You confirm</li><li>Saves it as a page or comment</li></ol>
+<figure class="shot"><a href="https://www.youtube.com/watch?v=Zbiq9biXC4g"><img src="media/handover-buddy.webp" width="681" height="321" loading="lazy" alt="A handover brief written by Handover Buddy in Rovo Chat. It lists open Jira issues with status, priority and due date."><span class="play">Watch the demo, 4:11</span></a><figcaption>A real brief from the demo site. The demo opens on YouTube.</figcaption></figure>
 </article>
 <article class="proj">
 <div><h3>MCP Trust Gate</h3><p>Test-runs MCP servers, the add-on tools that AI agents use, inside a sandbox. It scores their safety and needs human approval before connecting. Built during Agent Stack 48.</p><div class="links"><a href="https://abrsh43210.github.io/mcp-trust-gate/">See scan results</a><a href="https://github.com/abrsh43210/mcp-trust-gate">Code on GitHub</a></div></div>
 <ol class="line" style="--c:var(--blue)"><li>Finds a server</li><li>Runs it in a sandbox</li><li class="check">Scores it 0 to 100</li><li class="ask">A person approves</li><li>Connects that exact version</li></ol>
+<figure class="shot"><div class="film"><video controls muted playsinline preload="none" width="960" height="800" data-s="15" poster="media/trust-gate.webp" aria-label="Recording of the MCP Trust Gate approvals page"><source src="media/trust-gate.mp4" type="video/mp4"></video></div><figcaption>The approvals page, filled from saved scans. A poisoned test server scores 0 and cannot be approved. A safe one scores 100 and is approved with one press.</figcaption></figure>
 </article>
 <article class="proj">
 <div><h3>Grounded RAG</h3><p>Answers questions over mixed files, such as PDFs, spreadsheets, logs and images, and returns the source files. Scored 10/10 in Match 3 of the AMD AI League.</p><div class="links"><a href="https://github.com/abrsh43210/amd-league-mc3-rag-public">Code on GitHub</a></div></div>
 <ol class="line" style="--c:var(--amber)"><li>Reads every file</li><li>Finds the right ones</li><li>Writes an answer</li><li class="check">Checks it against the files</li><li>Answers with sources, or gives no answer</li></ol>
+<figure class="shot"><div class="film"><video controls muted playsinline preload="none" width="960" height="880" data-s="10" poster="media/grounded-rag.webp" aria-label="Recording of Grounded RAG searching its sample files"><source src="media/grounded-rag.mp4" type="video/mp4"></video></div><figcaption>The project's own search step, run on its sample files. The AI model that writes the answer needs an AMD GPU, so it is not in this recording.</figcaption></figure>
 </article>
 <article class="proj">
 <div><h3>Code Repair Agent</h3><p>Writes a code fix, runs the tests, and keeps the best result. A practice project on AMD GPUs.</p><div class="links"><a href="https://github.com/abrsh43210/amd-code-repair-agent">Code on GitHub</a></div></div>
 <ol class="line" style="--c:var(--green)"><li>Takes a bug and its tests</li><li>Tries small edits first</li><li>Asks a code model for fixes</li><li class="check">Runs the tests on each</li><li>Keeps the best fix</li></ol>
+<figure class="shot"><div class="film"><video controls muted playsinline preload="none" width="960" height="640" data-s="18" poster="media/code-repair.webp" aria-label="Recording of the Code Repair Agent fixing a small bug"><source src="media/code-repair.mp4" type="video/mp4"></video></div><figcaption>It finds a one-line bug with its quick edit step, before any AI model is needed, and the test passes.</figcaption></figure>
 </article>
 </section>
 
@@ -237,6 +249,9 @@ b.addEventListener('click',async()=>{
   setTimeout(()=>b.textContent='Copy email',2500)
 });
 }
+document.querySelectorAll(".film video").forEach(function(v){
+v.controls=false;var b=document.createElement("button");b.type="button";b.className="play";b.textContent="Play, "+v.dataset.s+" seconds";b.setAttribute("aria-label","Play. "+v.getAttribute("aria-label"));
+b.onclick=function(){b.remove();v.controls=true;v.play();v.focus()};v.parentNode.appendChild(b)});
 </script>
 </body>
 </html>
