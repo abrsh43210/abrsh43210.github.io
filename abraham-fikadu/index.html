@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abraham Fikadu</title>
+<meta name="claude:search" content="Personal website of Abraham Fikadu, an independent AI engineer in Addis Ababa. A one-page portfolio with four projects drawn as metro lines, services, badges and certificates, and contact links. Also: portfolio, resume page, CV site.">
+<meta name="description" content="Abraham Fikadu, independent AI engineer in Addis Ababa. I build AI agents and document tools that check their answers and ask a person before they act.">
+<meta property="og:title" content="Abraham Fikadu, AI engineer">
+<meta property="og:description" content="AI agents and document tools that check their answers and ask a person before they act.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 16h32' stroke='%230a5cff' stroke-width='8'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fff' stroke='%23000' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0e1116);--ink:light-dark(#0b0b0c,#f4f5f7);--soft:light-dark(#54575d,#adb3bd);--rule:light-dark(#d9dbdf,#2c323c);
+--red:light-dark(#e6261f,#ff5a52);--blue:light-dark(#0a5cff,#5b93ff);--amber:light-dark(#ffb400,#ffc02e);--green:light-dark(#00a05a,#25c57e);
+--field:light-dark(#0a5cff,#0b3fae)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:2px}
+a:hover{text-decoration-color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:3px}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h3{font-size:24px;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+section{padding-block:clamp(48px,7vw,92px)}
+.lead{color:var(--soft);max-width:60ch;margin-top:14px}
+
+nav{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;padding-block:14px;font-weight:600;font-size:16px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+
+.hero{padding-block:clamp(20px,4vw,52px) clamp(36px,5vw,64px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.intro p{font-size:clamp(18px,1.7vw,21px);line-height:1.45;max-width:36em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:3px solid var(--ink);border-radius:999px;font:600 16px/1 Figtree,system-ui,sans-serif;text-decoration:none;background:none;color:inherit;cursor:pointer}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.map{margin-top:clamp(24px,4vw,48px)}
+.map svg{display:block;width:100%;height:auto}
+.map .tall{display:none}
+.map path{fill:none;stroke-width:14;stroke-linejoin:round;stroke-linecap:round}
+.map text{fill:var(--ink);font:600 19px Figtree,system-ui,sans-serif}
+.map .big{font-weight:800;font-size:23px}.map .sm{font-weight:500;font-size:17px;fill:var(--soft)}
+.map .stop{fill:var(--bg);stroke:var(--ink);stroke-width:6}
+.r{stroke:var(--red)}.b{stroke:var(--blue)}.a{stroke:var(--amber)}.g{stroke:var(--green)}
+
+.proj{border-top:3px solid var(--ink);padding-block:30px 36px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px 56px}
+.proj:first-of-type{margin-top:36px}
+.proj p{margin-top:10px}.proj .links{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px;font-weight:600}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.line{display:flex;align-self:center;--c:var(--blue)}
+.line li{flex:1;position:relative;padding:36px 10px 0 0;font-size:15.5px;line-height:1.35}
+.line li::before{content:"";position:absolute;top:8px;left:0;right:0;height:10px;background:var(--c)}
+.line li:first-child::before{border-radius:5px 0 0 5px}
+.line li:last-child::before{right:auto;width:16px}
+.line li::after{content:"";position:absolute;top:3px;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:5px solid var(--c)}
+.line .check,.line .ask{font-weight:800}
+.line .check::after{border-color:var(--ink)}
+.line .ask::after{background:var(--ink);border-color:var(--ink);box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.key{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:20px;font-weight:600;font-size:16px}
+.key span{display:inline-flex;align-items:center;gap:12px}
+.key i{width:20px;height:20px;border-radius:50%;border:5px solid var(--ink);flex:none}
+.key .p i{background:var(--ink);box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink);margin-inline:6px}
+
+.work{background:var(--field);color:#fff}
+.work .lead{color:#fff}.work a:hover{text-decoration-color:#fff}
+.offer{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:30px}
+.offer li{border-top:3px solid #fff;padding-block:20px 30px}
+.offer p{margin-top:8px;max-width:52ch}
+
+.certs{margin-top:32px}
+.certs li{border-top:3px solid var(--ink);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.6fr) 150px;gap:6px 40px;padding-block:22px;align-items:baseline}
+.certs p{color:var(--soft)}.certs a{font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:clamp(36px,5vw,60px)}
+.rank{display:flex;gap:18px;align-items:baseline;border-top:3px solid var(--ink);padding-block:16px}
+.rank b{font-size:44px;line-height:1;font-weight:800;letter-spacing:-.03em;flex:0 0 122px;font-variant-numeric:tabular-nums}
+.about li{border-top:3px solid var(--ink);padding-block:16px}
+.two h3{margin-bottom:16px}
+
+.contact{background:light-dark(#0b0b0c,#000);color:#fff}
+.mail{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:22px}
+.mail a{font-size:clamp(19px,3vw,34px);font-weight:800;letter-spacing:-.01em;overflow-wrap:anywhere}
+.contact .btn{border-color:#fff}.contact .btn:hover{border-color:var(--blue)}
+.contact ul{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:26px;font-weight:600}
+.contact ul a{display:inline-flex;min-height:44px;align-items:center}
+.contact :focus-visible,.work :focus-visible{outline-color:#fff}
+.end{height:14px;display:flex}.end i{flex:1}
+
+@media(max-width:760px){
+.intro,.proj,.offer,.two{grid-template-columns:minmax(0,1fr)}
+.map .wide{display:none}.map .tall{display:block;max-width:440px}
+.line{flex-direction:column}
+.line li{padding:0 0 22px 40px;min-height:44px}
+.line li::before{top:0;bottom:0;left:5px;right:auto;width:10px;height:auto}
+.line li:first-child::before{border-radius:5px 5px 0 0}
+.line li:last-child{padding-bottom:0;min-height:26px}
+.line li:last-child::before{width:10px;bottom:auto;height:14px}
+.line li::after{top:1px;left:0}
+.certs li{grid-template-columns:minmax(0,1fr)}
+.rank b{flex-basis:88px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.work,.contact{background:none;color:#000}.btn{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#badges">Badges</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="wrap hero">
+<div class="intro">
+<h1>Abraham Fikadu</h1>
+<div>
+<p>AI engineer, independent, in Addis Ababa. I build AI agents and document tools that check their answers and ask a person before they act.</p>
+<div class="cta"><a class="btn main" href="#contact">Contact me</a><a class="btn" href="#projects">See projects</a></div>
+</div>
+</div>
+<div class="map">
+<svg class="wide" viewBox="13 8 1187 380" role="img" aria-label="Map of four projects as metro lines. All four stop at Checks its answer. Handover Buddy and MCP Trust Gate go on to A person says yes, then act. Grounded RAG and Code Repair Agent end with an answer and its sources, and the best tested fix.">
+<path class="r" d="M20 60H230L310 140H1180"/>
+<path class="b" d="M20 130H252L282 160H1000L1050 210H1180"/>
+<path class="a" d="M20 230H252L302 180H640L720 260H1180"/>
+<path class="g" d="M20 300H210L310 200H600L740 340H1180"/>
+<text x="20" y="38">Handover Buddy</text><text x="20" y="108">MCP Trust Gate</text><text x="20" y="208">Grounded RAG</text><text x="20" y="278">Code Repair Agent</text>
+<rect class="stop" x="446" y="122" width="36" height="96" rx="18"/>
+<text class="big" x="464" y="96" text-anchor="middle">Checks its answer</text>
+<rect class="stop" x="846" y="122" width="36" height="56" rx="18"/>
+<text class="big" x="864" y="96" text-anchor="middle">A person says yes</text>
+<circle class="stop" cx="1180" cy="140" r="13"/><text x="1193" y="112" text-anchor="end">Saves the brief</text>
+<circle class="stop" cx="1180" cy="210" r="13"/><text x="1193" y="186" text-anchor="end">Connects the tool</text>
+<circle class="stop" cx="1180" cy="260" r="13"/><text x="1193" y="296" text-anchor="end">Answers, with the source files</text>
+<circle class="stop" cx="1180" cy="340" r="13"/><text x="1193" y="376" text-anchor="end">Keeps the best tested fix</text>
+</svg>
+<svg class="tall" viewBox="0 0 400 664" role="img" aria-label="The same map for small screens: four projects stop at Checks its answer, and two of them also stop at A person says yes.">
+<path class="r" d="M20 48H160L190 78V520L220 550H380"/>
+<path class="b" d="M20 118H140L170 148V590L200 620H380"/>
+<path class="a" d="M380 48H240L210 78V380L240 410H380"/>
+<path class="g" d="M380 118H260L230 148V300L260 330H380"/>
+<text x="14" y="28">Handover Buddy</text><text x="14" y="98">MCP Trust Gate</text><text x="386" y="28" text-anchor="end">Grounded RAG</text><text x="386" y="98" text-anchor="end">Code Repair</text>
+<rect class="stop" x="152" y="212" width="96" height="36" rx="18"/>
+<text class="big" x="138" y="226" text-anchor="end">Checks its</text><text class="big" x="138" y="252" text-anchor="end">answer</text>
+<rect class="stop" x="152" y="450" width="56" height="36" rx="18"/>
+<text class="big" x="138" y="464" text-anchor="end">A person</text><text class="big" x="138" y="490" text-anchor="end">says yes</text>
+<circle class="stop" cx="380" cy="330" r="12"/><text x="392" y="364" text-anchor="end">Best tested fix</text>
+<circle class="stop" cx="380" cy="410" r="12"/><text x="392" y="444" text-anchor="end">Answer with sources</text>
+<circle class="stop" cx="380" cy="550" r="12"/><text x="392" y="584" text-anchor="end">Saves the brief</text>
+<circle class="stop" cx="380" cy="620" r="12"/><text x="392" y="654" text-anchor="end">Connects the tool</text>
+</svg>
+</div>
+</div>
+
+<section id="projects" class="wrap">
+<h2>Four projects, and where each one stops to check</h2>
+<div class="key"><span><i></i>Checks its own work</span><span class="p"><i></i>A person decides</span></div>
+
+<article class="proj">
+<div><h3>Handover Buddy</h3><p>A Rovo agent for Jira and Confluence. It writes a handover brief from your open work and saves it only after you agree. My Atlassian Codegeist 2026 entry.</p><div class="links"><a href="https://devpost.com/software/handover-buddy">See it on Devpost</a></div></div>
+<ol class="line" style="--c:var(--red)"><li>Reads your open Jira work</li><li>Finds related Confluence pages</li><li>Writes the brief</li><li class="ask">You confirm</li><li>Saves it as a page or comment</li></ol>
+</article>
+<article class="proj">
+<div><h3>MCP Trust Gate</h3><p>Test-runs MCP servers, the add-on tools that AI agents use, inside a sandbox. It scores their safety and needs human approval before connecting. Built during Agent Stack 48.</p><div class="links"><a href="https://abrsh43210.github.io/mcp-trust-gate/">See scan results</a><a href="https://github.com/abrsh43210/mcp-trust-gate">Code on GitHub</a></div></div>
+<ol class="line" style="--c:var(--blue)"><li>Finds a server</li><li>Runs it in a sandbox</li><li class="check">Scores it 0 to 100</li><li class="ask">A person approves</li><li>Connects that exact version</li></ol>
+</article>
+<article class="proj">
+<div><h3>Grounded RAG</h3><p>Answers questions over mixed files, such as PDFs, spreadsheets, logs and images, and returns the source files. Scored 10/10 in Match 3 of the AMD AI League.</p><div class="links"><a href="https://github.com/abrsh43210/amd-league-mc3-rag-public">Code on GitHub</a></div></div>
+<ol class="line" style="--c:var(--amber)"><li>Reads every file</li><li>Finds the right ones</li><li>Writes an answer</li><li class="check">Checks it against the files</li><li>Answers with sources, or gives no answer</li></ol>
+</article>
+<article class="proj">
+<div><h3>Code Repair Agent</h3><p>Writes a code fix, runs the tests, and keeps the best result. A practice project on AMD GPUs.</p><div class="links"><a href="https://github.com/abrsh43210/amd-code-repair-agent">Code on GitHub</a></div></div>
+<ol class="line" style="--c:var(--green)"><li>Takes a bug and its tests</li><li>Tries small edits first</li><li>Asks a code model for fixes</li><li class="check">Runs the tests on each</li><li>Keeps the best fix</li></ol>
+</article>
+</section>
+
+<section id="services" class="work">
+<div class="wrap">
+<h2>What I can do for you</h2>
+<p class="lead">I am open to remote and freelance work.</p>
+<ul class="offer">
+<li><h3>AI agents that ask first</h3><p>An agent that does the reading and the writing inside your tools, and waits for your yes before it saves, sends or connects anything.</p></li>
+<li><h3>Answers from your documents</h3><p>A search tool over your PDFs, spreadsheets and scans that shows which file each answer came from.</p></li>
+<li><h3>Financial records put in order</h3><p>Bank statements and receipts matched line by line. I have reconciled more than 5,000 transactions from four banks as a freelance analyst.</p></li>
+<li><h3>Amharic and English AI review</h3><p>Checking and rating AI answers in both languages. Amharic is my native language and my English is upper intermediate.</p></li>
+</ul>
+</div>
+</section>
+
+<section id="badges" class="wrap">
+<h2>Badges and certificates</h2>
+<p class="lead">Each link opens the public certificate page, so you can check it yourself.</p>
+<ul class="certs">
+<li><h3>AMD ROCm Certified Associate</h3><p>Certification from AMD for AI and high-performance software on AMD GPUs. November 2026, valid to November 2028.</p><a href="https://www.credly.com/badges/1fbf48fe-3b93-44e9-a658-0f8ef7400cb0">Check on Credly</a></li>
+<li><h3>Microsoft Pro Badge: GitHub Copilot, Proficient</h3><p>Skill badge from Microsoft, based on real use. December 2026, valid to June 2027.</p><a href="https://www.credly.com/badges/75a83d06-57a6-42fe-98c7-090c28ed9eda">Check on Credly</a></li>
+<li><h3>Artificial Intelligence Fundamentals</h3><p>Udacity Nanodegree program, through 5 Million Ethiopian Coders. March 2025.</p><a href="https://www.udacity.com/certificate/e/11b83a6e-08e8-11f0-a493-9fc70588edb0">Check on Udacity</a></li>
+<li><h3>Data Cleaning, Analysis and Visualization</h3><p>Three-day training by 3iS and CCRDA for humanitarian and development programs, funded by European Union Humanitarian Aid. October 2025.</p><p>Copy on request</p></li>
+</ul>
+<div class="two">
+<div><h3>Competitions and courses</h3>
+<div class="rank"><b>6th</b><span>in the Mini-Challenge results of the AMD AI League 2026, as a solo entrant</span></div>
+<div class="rank"><b>7th</b><span>in Top Builders at the AMD AI League 2026. <a href="https://lablab.build/ai-hackathons/amd-lablab-ai-academy-challenge/live">See both results</a> (Abe Builds AMD)</span></div>
+<div class="rank"><b>25</b><span>AMD AI Academy courses completed</span></div>
+<div class="rank"><b>3</b><span>lablab.ai events with a participation certificate in 2026: AMD Developer Hackathon ACT II, AMD AI League and Agent Stack 48</span></div>
+</div>
+<div class="about"><h3>Background</h3>
+<ul>
+<li>Architecture and Urban Planning at Unity University. The final project is still to come.</li>
+<li>Amharic (native) and English (upper intermediate).</li>
+<li>Based in Addis Ababa, Ethiopia (UTC+3).</li>
+</ul></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Tell me what you need built or checked</h2>
+<div class="mail"><a id="mail" href="mailto:abrahamgetachew23@gmail.com">abrahamgetachew23@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button></div>
+<ul><li><a href="https://www.linkedin.com/in/abraham-fikadu">LinkedIn</a></li><li><a href="https://github.com/abrsh43210">GitHub</a></li><li><a href="https://www.credly.com/users/abraham-fikadu">Credly</a></li></ul>
+</div>
+</section>
+</main>
+<div class="end" aria-hidden="true"><i style="background:var(--red)"></i><i style="background:var(--blue)"></i><i style="background:var(--amber)"></i><i style="background:var(--green)"></i></div>
+<script>
+{
+const b=document.getElementById('copy'),m=document.getElementById('mail');
+b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(m.textContent);b.textContent='Copied'}
+  catch{getSelection().selectAllChildren(m);b.textContent='Selected, now copy'}
+  setTimeout(()=>b.textContent='Copy email',2500)
+});
+}
+</script>
+</body>
+</html>
