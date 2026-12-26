@@ -4,6 +4,6 @@ Ge'ez Genesis Factory is a private production tool used only by the owner of the
 
 It is not offered to the public.
 
-Privacy policy: https://abrsh43210.github.io/privacy
+Privacy policy: <https://abrsh43210.github.io/privacy>
 
 Contact: abrahamfikadu747@gmail.com
